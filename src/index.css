@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+body {
+  @apply antialiased text-slate-900 bg-[#F5F5F5];
+  -webkit-tap-highlight-color: transparent;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "新竹樂樂棒 Chill",
+  "description": "一個樂樂棒球比賽記錄工具，支援對戰表排程、殘壘累計、打擊與防守數據追蹤。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
